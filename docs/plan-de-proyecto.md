@@ -31,7 +31,7 @@ En Villarrica hay varios fabricantes de básculas. "Básculas Paraguay" puede se
 | Negocio de Villarrica | Lo que dicen las fuentes públicas | ¿Se leyó la fuente? |
 |---|---|---|
 | Básculas Longhino | Básculas para camiones, ganado e industria; reparaciones y repuestos. Dice existir desde 1949. Planta en Ruta 8, Km 175. [Sitio](https://basculaslonghino.com/nosotros.php) | Sí |
-| Báscula Longhino S.A. | Proveedor del Estado desde 2009, RUC 80027070-3, Ruta 8, Km 178. En el listado de la DNIT figura con suspensión temporal. [Registro](https://www.contrataciones.gov.py/proveedor/bascula-longhino-sa.html) | Sí |
+| Báscula Longhino S.A. | Proveedor del Estado desde 2009, RUC 80027070-3, Ruta 8, Km 178. [Registro](https://www.contrataciones.gov.py/proveedor/bascula-longhino-sa.html) | Sí |
 | Básculas y Balanzas LB | Básculas para ganado mecánicas y electrónicas; instalación gratuita en todo el país. [Facebook](https://www.facebook.com/basculalonghinosa/) | Solo resumen del buscador |
 | Básculas San Andrés | Básculas para ganado, bretes y cepos. [Facebook](https://www.facebook.com/sanandres.basculas/) | Solo resumen del buscador |
 | Inagro "Mainumby" | Básculas y cepos, asistencia técnica; unos 3.300 "me gusta". [Facebook](https://www.facebook.com/basculasycepos/) | Solo resumen del buscador |
