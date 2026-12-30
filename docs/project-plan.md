@@ -12,12 +12,13 @@ The plan has three steps:
 2. **April to September 2027:** offer yearly service contracts, including truck scales through a partner who owns certified weights.
 3. **October to December 2027:** add a simple weighing app, only if customers have asked for it.
 
-**Settle this first: which company is it?** No source I could open names a business called exactly "Básculas Paraguay" in Villarrica. The plan is written to fit any scale maker in the city, but the owner needs to confirm the legal name, tax ID (RUC) and brand rights before money is spent.
+**Settle this first: who is behind the name?** "Basculas Paraguay" has its own Google listing, but I could not open its details. The legal name, tax ID (RUC) and any tie to another local maker are still unknown. The plan fits any scale maker in Villarrica, but the owner needs to confirm these before money is spent.
 
 ## What is known about the company
 
 I searched the name, tried the likely web addresses, and checked directories, classifieds, news and the state supplier registry.
 
+- Google has a [listing named "Basculas Paraguay"](https://share.google/P5gpCJPDoNLSRwiU8). Google blocked automated access, so its address, phone, hours and reviews are not included here.
 - `basculasparaguay.com` and `basculasparaguay.com.py` did not load. That does not prove they are unregistered.
 - Facebook and Instagram show only a login page to outside tools, so a page under that name may exist without my having seen it.
 - "Balanzas Paraguayas S.A." (Balpar) has a similar name but is an Asunción company. It is a competitor, and customers could confuse the two.
@@ -92,7 +93,7 @@ These are the companies' own claims, mostly from search extracts. [Balpar profil
 This is my reading of the Villarrica trade in general, not of the company's books.
 
 - **Strengths:** a city with several scale makers and decades of craft; the ability to build to order and to repair what others only resell.
-- **Weaknesses:** hard to find online under its own name; no published prices; income that depends on one-off sales.
+- **Weaknesses:** little to be found online beyond a Google listing; no published prices; income that depends on one-off sales.
 - **Opportunities:** yearly verification, conversions, thin competition for technical tenders.
 - **Threats:** cheap imported load bars, better-equipped national rivals, fewer producers, confusion with Balpar and Longhino.
 
@@ -117,7 +118,7 @@ Lead with the conversion. It is the cheapest thing to say yes to, and every one 
 | Ask INTN about the current rule, model approval, repairer requirements and fees | Technical lead | Answers in writing |
 | List every scale sold or repaired: customer, place, capacity, type, date | Office | 100 records, or all that exist |
 | Call 50 past customers | Sales | 50 calls logged, 10 paid visits booked |
-| Publish one page with products, starting prices, photos and a WhatsApp button | Digital | Live, and on Google Maps |
+| Publish one page with products, starting prices, photos and a WhatsApp button | Digital | Live, and linked from the existing Google listing |
 | Fit a numbered QR plate at every visit | Workshop | On every scale visited |
 
 **Continue if** at least 10 conversions or service visits were paid for. If not, find out why before building anything.
@@ -208,4 +209,4 @@ Answers to 2, 3 and 4 could change the order of this plan.
 
 - **Read directly:** the Longhino site, supplier registry, news report on the charges, INTN regulation and report, cement tender, Balpar profile, SIAP article, price listings.
 - **Search extracts only:** Facebook pages, Tocheto, MTD, Schwer, Oeste, herd decline, flood and credit figures.
-- **Not available:** company accounts, customer reviews, staff numbers, Guairá herd size and any page under the exact name "Básculas Paraguay".
+- **Not available:** company accounts, customer reviews, staff numbers, Guairá herd size and the details inside the "Basculas Paraguay" Google listing.
