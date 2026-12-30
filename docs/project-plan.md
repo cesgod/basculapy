@@ -12,13 +12,16 @@ The plan has three steps:
 2. **April to September 2027:** offer yearly service contracts, including truck scales through a partner who owns certified weights.
 3. **October to December 2027:** add a simple weighing app, only if customers have asked for it.
 
-**Settle this first: who is behind the name?** "Basculas Paraguay" has its own Google listing, but I could not open its details. The legal name, tax ID (RUC) and any tie to another local maker are still unknown. The plan fits any scale maker in Villarrica, but the owner needs to confirm these before money is spent.
+**Settle this first: who is behind the name?** "Basculas Paraguay" has its own Google listing, but I could not open its details. The RUC believed to be the company's, 80092756-7, belongs to **Gimenez Ramirez y Cia S.A.** and is active. The owner should confirm that this is the right company, and that it holds the rights to the name, before money is spent.
 
 ## What is known about the company
 
 I searched the name, tried the likely web addresses, and checked directories, classifieds, news and the state supplier registry.
 
 - Google has a [listing named "Basculas Paraguay"](https://share.google/P5gpCJPDoNLSRwiU8). Google blocked automated access, so its address, phone, hours and reviews are not included here.
+- The [tax office register](https://www.dnit.gov.py/web/portal-institucional/listado-de-ruc-con-sus-equivalencias) lists RUC 80092756-7 as Gimenez Ramirez y Cia S.A., status active. The register gives no trade name, address or activity, so it does not prove the link to "Basculas Paraguay".
+- No company in that register has "Básculas Paraguay" as its legal name. The closest is Bascula G3 Paraguay E.A.S., a different company.
+- The RUC does not appear in the state supplier search, so the company would need to register before bidding on tenders.
 - `basculasparaguay.com` and `basculasparaguay.com.py` did not load. That does not prove they are unregistered.
 - Facebook and Instagram show only a login page to outside tools, so a page under that name may exist without my having seen it.
 - "Balanzas Paraguayas S.A." (Balpar) has a similar name but is an Asunción company. It is a competitor, and customers could confuse the two.
@@ -28,7 +31,7 @@ Villarrica has several scale makers. "Básculas Paraguay" may be a trade name of
 | Villarrica business | What public sources say | Read directly? |
 |---|---|---|
 | Básculas Longhino | Truck, livestock and industrial scales; repairs and parts. Claims to date from 1949. Plant at Ruta 8, Km 175. [Site](https://basculaslonghino.com/nosotros.php) | Yes |
-| Báscula Longhino S.A. | State supplier since 2009, RUC 80027070-3, Ruta 8, Km 178. [Registry](https://www.contrataciones.gov.py/proveedor/bascula-longhino-sa.html) | Yes |
+| Báscula Longhino S.A. | State supplier since 2009, RUC 80027070-3, Ruta 8, Km 178. The tax register shows it as temporarily suspended. [Registry](https://www.contrataciones.gov.py/proveedor/bascula-longhino-sa.html) | Yes |
 | Básculas y Balanzas LB | Mechanical and electronic livestock scales; free installation nationwide. [Facebook](https://www.facebook.com/basculalonghinosa/) | Search extract |
 | Básculas San Andrés | Livestock scales, chutes and head gates. [Facebook](https://www.facebook.com/sanandres.basculas/) | Search extract |
 | Inagro "Mainumby" | Scales and head gates, technical support; about 3,300 page likes. [Facebook](https://www.facebook.com/basculasycepos/) | Search extract |
@@ -114,7 +117,7 @@ Lead with the conversion. It is the cheapest thing to say yes to, and every one 
 
 | Task | Owner | Done when |
 |---|---|---|
-| Confirm legal name, RUC, trademark and social accounts | Owner, lawyer | Written confirmation in hand |
+| Confirm the company behind the RUC, trademark and social accounts | Owner, lawyer | Written confirmation in hand |
 | Ask INTN about the current rule, model approval, repairer requirements and fees | Technical lead | Answers in writing |
 | List every scale sold or repaired: customer, place, capacity, type, date | Office | 100 records, or all that exist |
 | Call 50 past customers | Sales | 50 calls logged, 10 paid visits booked |
@@ -195,7 +198,7 @@ Government flood-recovery credit for small businesses was announced in December 
 
 ## Seven questions for the owner
 
-1. What are the legal name, RUC and year founded, and is there any tie to Longhino or another local maker?
+1. Is Gimenez Ramirez y Cia S.A. (RUC 80092756-7) the right company? When was it founded, and is there any tie to Longhino or another local maker?
 2. How many scales have been sold, and are there records?
 3. What were sales in the last 12 months, split by new scales, repairs and parts?
 4. What does each product cost to make?
@@ -207,6 +210,6 @@ Answers to 2, 3 and 4 could change the order of this plan.
 
 ## How reliable this is
 
-- **Read directly:** the Longhino site, supplier registry, news report on the charges, INTN regulation and report, cement tender, Balpar profile, SIAP article, price listings.
+- **Read directly:** the Longhino site, tax office register, supplier registry, news report on the charges, INTN regulation and report, cement tender, Balpar profile, SIAP article, price listings.
 - **Search extracts only:** Facebook pages, Tocheto, MTD, Schwer, Oeste, herd decline, flood and credit figures.
 - **Not available:** company accounts, customer reviews, staff numbers, Guairá herd size and the details inside the "Basculas Paraguay" Google listing.

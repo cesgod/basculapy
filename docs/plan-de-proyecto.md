@@ -12,13 +12,16 @@ El plan tiene tres pasos:
 2. **Abril a septiembre de 2027:** ofrecer contratos de servicio anual, incluidas las básculas para camiones, con un socio que tenga pesas certificadas.
 3. **Octubre a diciembre de 2027:** sumar una aplicación sencilla de pesaje, solo si los clientes la pidieron.
 
-**Lo primero que hay que aclarar: ¿quién está detrás del nombre?** "Basculas Paraguay" tiene su propia ficha en Google, pero no fue posible abrir sus datos. Todavía no se conocen la razón social, el RUC ni si hay relación con otro fabricante local. El plan sirve para cualquier fabricante de básculas de Villarrica, pero el dueño debe confirmar esos datos antes de gastar dinero.
+**Lo primero que hay que aclarar: ¿quién está detrás del nombre?** "Basculas Paraguay" tiene su propia ficha en Google, pero no fue posible abrir sus datos. El RUC que se cree que es de la empresa, 80092756-7, pertenece a **Gimenez Ramirez y Cia S.A.** y está activo. Antes de gastar dinero, el dueño debe confirmar que es la empresa correcta y que tiene los derechos sobre el nombre.
 
 ## Lo que se sabe de la empresa
 
 Se buscó el nombre, se probaron las direcciones web más probables y se revisaron guías comerciales, clasificados, noticias y el registro de proveedores del Estado.
 
 - Google tiene una [ficha con el nombre "Basculas Paraguay"](https://share.google/P5gpCJPDoNLSRwiU8). Google bloqueó el acceso automático, por eso aquí no figuran la dirección, el teléfono, el horario ni las reseñas.
+- El [listado de RUC de la DNIT](https://www.dnit.gov.py/web/portal-institucional/listado-de-ruc-con-sus-equivalencias) registra el 80092756-7 a nombre de Gimenez Ramirez y Cia S.A., en estado activo. El listado no indica nombre comercial, dirección ni actividad, así que no prueba la relación con "Basculas Paraguay".
+- Ninguna empresa de ese listado tiene "Básculas Paraguay" como razón social. La más parecida es Bascula G3 Paraguay E.A.S., que es otra empresa.
+- El RUC no aparece en el buscador de proveedores del Estado, así que la empresa tendría que inscribirse antes de presentarse a licitaciones.
 - `basculasparaguay.com` y `basculasparaguay.com.py` no cargaron. Eso no prueba que estén libres.
 - Facebook e Instagram solo muestran la pantalla de inicio de sesión a las herramientas externas. Puede existir una página con ese nombre que no se haya podido ver.
 - "Balanzas Paraguayas S.A." (Balpar) tiene un nombre parecido, pero es una empresa de Asunción. Es competencia, y los clientes podrían confundirlas.
@@ -28,7 +31,7 @@ En Villarrica hay varios fabricantes de básculas. "Básculas Paraguay" puede se
 | Negocio de Villarrica | Lo que dicen las fuentes públicas | ¿Se leyó la fuente? |
 |---|---|---|
 | Básculas Longhino | Básculas para camiones, ganado e industria; reparaciones y repuestos. Dice existir desde 1949. Planta en Ruta 8, Km 175. [Sitio](https://basculaslonghino.com/nosotros.php) | Sí |
-| Báscula Longhino S.A. | Proveedor del Estado desde 2009, RUC 80027070-3, Ruta 8, Km 178. [Registro](https://www.contrataciones.gov.py/proveedor/bascula-longhino-sa.html) | Sí |
+| Báscula Longhino S.A. | Proveedor del Estado desde 2009, RUC 80027070-3, Ruta 8, Km 178. En el listado de la DNIT figura con suspensión temporal. [Registro](https://www.contrataciones.gov.py/proveedor/bascula-longhino-sa.html) | Sí |
 | Básculas y Balanzas LB | Básculas para ganado mecánicas y electrónicas; instalación gratuita en todo el país. [Facebook](https://www.facebook.com/basculalonghinosa/) | Solo resumen del buscador |
 | Básculas San Andrés | Básculas para ganado, bretes y cepos. [Facebook](https://www.facebook.com/sanandres.basculas/) | Solo resumen del buscador |
 | Inagro "Mainumby" | Básculas y cepos, asistencia técnica; unos 3.300 "me gusta". [Facebook](https://www.facebook.com/basculasycepos/) | Solo resumen del buscador |
@@ -114,7 +117,7 @@ Conviene empezar por la conversión. Es lo más fácil de aceptar para el client
 
 | Tarea | Responsable | Está lista cuando |
 |---|---|---|
-| Confirmar razón social, RUC, marca y cuentas en redes | Dueño, abogado | Hay confirmación por escrito |
+| Confirmar la empresa titular del RUC, la marca y cuentas en redes | Dueño, abogado | Hay confirmación por escrito |
 | Consultar al INTN sobre la norma vigente, la aprobación de modelo, los requisitos para reparadores y las tarifas | Responsable técnico | Hay respuestas por escrito |
 | Listar cada báscula vendida o reparada: cliente, lugar, capacidad, tipo, fecha | Oficina | Hay 100 registros, o todos los que existan |
 | Llamar a 50 clientes anteriores | Ventas | Hay 50 llamadas anotadas y 10 visitas pagadas agendadas |
@@ -195,7 +198,7 @@ En diciembre de 2026 el Gobierno anunció créditos para mipymes afectadas por l
 
 ## Siete preguntas para el dueño
 
-1. ¿Cuál es la razón social, el RUC y el año de fundación? ¿Hay alguna relación con Longhino u otro fabricante local?
+1. ¿Es Gimenez Ramirez y Cia S.A. (RUC 80092756-7) la empresa correcta? ¿En qué año se fundó? ¿Hay alguna relación con Longhino u otro fabricante local?
 2. ¿Cuántas básculas se vendieron? ¿Hay registros?
 3. ¿Cuánto se vendió en los últimos 12 meses, separado en básculas nuevas, reparaciones y repuestos?
 4. ¿Cuánto cuesta fabricar cada producto?
@@ -207,6 +210,6 @@ Las respuestas 2, 3 y 4 podrían cambiar el orden de este plan.
 
 ## Qué tan confiable es esta información
 
-- **Fuentes leídas directamente:** el sitio de Longhino, el registro de proveedores, la nota sobre la imputación, el reglamento y el informe del INTN, la licitación de la INC, el perfil de Balpar, la nota del SIAP y los avisos con precios.
+- **Fuentes leídas directamente:** el sitio de Longhino, el listado de RUC de la DNIT, el registro de proveedores, la nota sobre la imputación, el reglamento y el informe del INTN, la licitación de la INC, el perfil de Balpar, la nota del SIAP y los avisos con precios.
 - **Solo resúmenes del buscador:** las páginas de Facebook, Tocheto, MTD, Schwer, Oeste, la caída del hato y los datos sobre inundaciones y créditos.
 - **No disponible:** la contabilidad de la empresa, las reseñas de clientes, la cantidad de empleados, el hato de Guairá y los datos de la ficha de Google de "Basculas Paraguay".
