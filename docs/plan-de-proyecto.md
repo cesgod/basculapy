@@ -38,12 +38,6 @@ En Villarrica hay varios fabricantes de básculas. "Básculas Paraguay" puede se
 | Taller de Hugo Benítez Barreto | Básculas mecánicas para ganado, 40 a 50 instaladas, 30 años de experiencia (aviso de 2020). [Aviso](https://clasipar.paraguay.com/electronica/otros-electronica/fabrica-de-basculas-para-ganado-cana-dulce-pilones-766303) | Sí |
 | J.G. Básculas, San Luis Básculas | Solo aparecen en guías comerciales, con datos quizás desactualizados | Solo resumen del buscador |
 
-### Un asunto legal para verificar
-
-En julio de 2026, un medio local informó que la Fiscalía imputó por lesión de confianza a dos directivos de Agro Industrial Ñumi S.A., descrita como la empresa original de la marca Longhino. El caso trata de la venta de un inmueble y de unos Gs. 3.600 millones. Los directivos sostienen que el dinero se repartió entre los accionistas. **Una imputación no es una declaración de culpabilidad**, como lo recuerda [la propia nota](https://www.visioncomunicaciones.com.py/post/imputan-a-directivos-de-ex-b%C3%A1sculas-longhino-investigan-presunto-desv%C3%ADo-de-g-3-600-millones).
-
-**No se encontró ninguna relación entre este caso y "Básculas Paraguay".** Solo importa si el negocio comparte dueños, local o marca con Longhino. En ese caso, un abogado debería confirmar de quién es la marca antes de cualquier cambio de imagen.
-
 ## Cómo está el mercado
 
 ### Menos productores, más registros
@@ -210,6 +204,6 @@ Las respuestas 2, 3 y 4 podrían cambiar el orden de este plan.
 
 ## Qué tan confiable es esta información
 
-- **Fuentes leídas directamente:** el sitio de Longhino, el listado de RUC de la DNIT, el registro de proveedores, la nota sobre la imputación, el reglamento y el informe del INTN, la licitación de la INC, el perfil de Balpar, la nota del SIAP y los avisos con precios.
+- **Fuentes leídas directamente:** el sitio de Longhino, el listado de RUC de la DNIT, el registro de proveedores, el reglamento y el informe del INTN, la licitación de la INC, el perfil de Balpar, la nota del SIAP y los avisos con precios.
 - **Solo resúmenes del buscador:** las páginas de Facebook, Tocheto, MTD, Schwer, Oeste, la caída del hato y los datos sobre inundaciones y créditos.
 - **No disponible:** la contabilidad de la empresa, las reseñas de clientes, la cantidad de empleados, el hato de Guairá y los datos de la ficha de Google de "Basculas Paraguay".
